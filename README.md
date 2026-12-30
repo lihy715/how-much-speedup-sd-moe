@@ -21,7 +21,7 @@ In speculative decoding (SD), a drafter proposes several tokens and the target m
 We study six MoE and four dense targets. **Ideal speedup** compares the time to decode a block one token at a time with the time to verify it in one pass, assuming every draft token is accepted and verification is the only cost. **Realized speedup** compares decoding throughput with a real drafter against ordinary decoding in the same setting.
 
 
-![Paper overview showing the stages of speculative decoding, the gap from ideal to realized speedup, and the effects of block length, batch size, and expert placement.](assets/figures/overview.png)
+![Paper overview showing the stages of speculative decoding, the gap from ideal to realized speedup, and the effects of block length, batch size, and expert placement.](assets/overview.png)
 
 
 
